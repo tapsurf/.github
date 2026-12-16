@@ -14,7 +14,7 @@ The products and services below are planned and are not yet commercially availab
 <p align="center"><img src="assets/graphics/product-ecosystem.svg" width="100%" alt="Planned TapSurf products, described in the list below"></p>
 
 - **TapSurf Connect:** customer internet access, package purchases and the connectivity experience.
-- **TapSurf Manager:** network management, sales analytics, package configuration and customer management for property owners and businesses.
+- **TapSurf Manager:** planned network management, flexible package configuration, customer management and advisory pricing and profitability insights for property owners and businesses.
 - **TapSurf Admin:** internal platform administration, partner management, financial reporting and operational monitoring.
 - **TapSurf API:** the backend for payments, authentication, network integrations and platform operations.
 - **TapSurf Services:** professional network installation, configuration, maintenance and technical support.
